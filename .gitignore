@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local data
+leads.csv
+
+# Secrets
+locaa-ai-dfe930087ee0.json
